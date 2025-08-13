@@ -1,8 +1,8 @@
 # NanoNLP
 
-🔗 **GitHub Repository:** [https://github.com/PotatoHD404/NanoNLP/](https://github.com/PotatoHD404/NanoNLP/)
-
 [🇷🇺 Russian documentation](https://github.com/PotatoHD404/NanoNLP/blob/main/README.ru.md)
+
+🔗 **GitHub Repository:** [https://github.com/PotatoHD404/NanoNLP/](https://github.com/PotatoHD404/NanoNLP/)
 
 > **Brief description:**  
 > **NanoNLP** — a tiny FastAPI service for embeddings, reranking, and (future) lightweight LLM inference with OpenAI/Ollama/Cohere-style endpoints.
